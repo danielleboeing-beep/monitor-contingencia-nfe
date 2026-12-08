@@ -1,40 +1,7 @@
 {
   "svc_an": {},
   "svc_an_agendadas": {},
-  "svc_rs": {
-    "AM": {
-      "ativa": false,
-      "desde": null
-    },
-    "BA": {
-      "ativa": false,
-      "desde": null
-    },
-    "GO": {
-      "ativa": true,
-      "desde": "29/11/2026 08:54"
-    },
-    "MA": {
-      "ativa": false,
-      "desde": null
-    },
-    "MS": {
-      "ativa": false,
-      "desde": null
-    },
-    "MT": {
-      "ativa": false,
-      "desde": null
-    },
-    "PE": {
-      "ativa": false,
-      "desde": null
-    },
-    "PR": {
-      "ativa": true,
-      "desde": "03/11/2026 00:00"
-    }
-  },
+  "svc_rs": {},
   "svc_rs_agendadas": {},
-  "ultima_verificacao": "2026-12-08T11:14:52.820261+00:00"
+  "ultima_verificacao": "2026-12-08T22:23:58.675201+00:00"
 }

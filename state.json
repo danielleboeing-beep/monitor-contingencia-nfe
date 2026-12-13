@@ -7,8 +7,8 @@
       "desde": null
     },
     "BA": {
-      "ativa": false,
-      "desde": null
+      "ativa": true,
+      "desde": "12/12/2026 17:49"
     },
     "GO": {
       "ativa": true,
@@ -36,5 +36,5 @@
     }
   },
   "svc_rs_agendadas": {},
-  "ultima_verificacao": "2026-12-12T10:07:18.818263+00:00"
+  "ultima_verificacao": "2026-12-13T01:59:52.479558+00:00"
 }

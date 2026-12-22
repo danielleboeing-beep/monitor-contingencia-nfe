@@ -3,8 +3,8 @@
   "svc_an_agendadas": {},
   "svc_rs": {
     "AM": {
-      "ativa": false,
-      "desde": null
+      "ativa": true,
+      "desde": "22/12/2026 00:00"
     },
     "BA": {
       "ativa": false,
@@ -36,5 +36,5 @@
     }
   },
   "svc_rs_agendadas": {},
-  "ultima_verificacao": "2026-12-22T11:31:20.817796+00:00"
+  "ultima_verificacao": "2026-12-22T18:09:27.677804+00:00"
 }

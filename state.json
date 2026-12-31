@@ -19,8 +19,8 @@
       "desde": null
     },
     "MS": {
-      "ativa": false,
-      "desde": null
+      "ativa": true,
+      "desde": "31/12/2026 00:00"
     },
     "MT": {
       "ativa": false,
@@ -35,8 +35,6 @@
       "desde": "03/11/2026 00:00"
     }
   },
-  "svc_rs_agendadas": {
-    "MS": "31/12/2026 00:00 até 04/01/2027 09:00"
-  },
-  "ultima_verificacao": "2026-12-30T22:51:38.683211+00:00"
+  "svc_rs_agendadas": {},
+  "ultima_verificacao": "2026-12-31T03:10:24.471556+00:00"
 }
